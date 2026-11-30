@@ -152,7 +152,7 @@
           "name": "Cheese Meat Doner",
           "description": "Melted mozzarella cheese in clay oven with grilled beef and mixed sweet peppers. Lettuce, tomatoes, onions, red cabbage, with optional spicy or regular sauce.",
           "price": 9000,
-          "image": "/new/mozza-cheese-doner.jpeg",
+          "image": "/new/cheese-meat-doner.jpeg",
           "isSpecial": true
         }
       ]
