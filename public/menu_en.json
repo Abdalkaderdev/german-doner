@@ -126,9 +126,17 @@
       "name": "Dite Doner",
       "items": [
         {
-          "id": "dite-doner",
-          "name": "Dite Doner",
-          "description": "Lettuce, tomatoes, onions, red cabbage, with optional spicy or sweet sauce.",
+          "id": "dite-doner-chicken",
+          "name": "Dite Doner Chicken",
+          "description": "Grilled chicken with lettuce, tomatoes, onions, red cabbage, with optional spicy or sweet sauce.",
+          "price": 7500,
+          "image": "/new/dite-doner.jpeg",
+          "isSpecial": true
+        },
+        {
+          "id": "dite-doner-meat",
+          "name": "Dite Doner Meat",
+          "description": "Grilled beef with lettuce, tomatoes, onions, red cabbage, with optional spicy or sweet sauce.",
           "price": 8500,
           "image": "/new/dite-doner.jpeg",
           "isSpecial": true
@@ -153,6 +161,20 @@
           "description": "Melted mozzarella cheese in clay oven with grilled beef and mixed sweet peppers. Lettuce, tomatoes, onions, red cabbage, with optional spicy or regular sauce.",
           "price": 9000,
           "image": "/new/cheese-meat-doner.jpeg",
+          "isSpecial": true
+        },
+        {
+          "id": "cheese-meat-yufka",
+          "name": "Cheese Meat Yufka",
+          "description": "Fresh house-made saj bread with mozzarella melted in clay oven, grilled beef, and mixed sweet peppers. Lettuce, tomatoes, onions, red cabbage, with optional spicy or regular sauce.",
+          "price": 9000,
+          "isSpecial": true
+        },
+        {
+          "id": "cheese-chicken-yufka",
+          "name": "Cheese Chicken Yufka",
+          "description": "Fresh house-made saj bread with mozzarella melted in clay oven, grilled chicken, and mixed sweet peppers. Lettuce, tomatoes, onions, red cabbage, with optional spicy or regular sauce.",
+          "price": 8000,
           "isSpecial": true
         }
       ]
