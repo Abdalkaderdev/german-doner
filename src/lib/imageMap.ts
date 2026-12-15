@@ -43,6 +43,8 @@ export const localImageByItemId: Record<string, string> = {
   "dite-doner-meat": "/new/dite-doner.jpeg",
   "cheese-chicken-doner": "/new/mozza-cheese-doner.jpeg",
   "cheese-meat-doner": "/new/cheese-meat-doner.jpeg",
+  "cheese-meat-yufka": "/new/cheese-yufka.jpeg",
+  "cheese-chicken-yufka": "/new/cheese-yufka.jpeg",
   "doner-pizza": "/images/optimized/IMG_3778.PNG.webp",
   "doner-chicken-pizza": "/images/upload/IMG_4124.JPG",
   "doner-box": "/images/optimized/IMG_3899.webp",

@@ -168,14 +168,16 @@
           "name": "Cheese Meat Yufka",
           "description": "Fresh house-made saj bread with mozzarella melted in clay oven, grilled beef, and mixed sweet peppers. Lettuce, tomatoes, onions, red cabbage, with optional spicy or regular sauce.",
           "price": 9000,
-          "isSpecial": true
+          "isSpecial": true,
+          "image": "/new/cheese-yufka.jpeg"
         },
         {
           "id": "cheese-chicken-yufka",
           "name": "Cheese Chicken Yufka",
           "description": "Fresh house-made saj bread with mozzarella melted in clay oven, grilled chicken, and mixed sweet peppers. Lettuce, tomatoes, onions, red cabbage, with optional spicy or regular sauce.",
           "price": 8000,
-          "isSpecial": true
+          "isSpecial": true,
+          "image": "/new/cheese-yufka.jpeg"
         }
       ]
     },
